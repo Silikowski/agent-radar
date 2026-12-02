@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:55:18.305Z",
+  "generated_at": "2026-12-02T05:30:09.501Z",
   "analysis": {
     "market_sentiment": "Data Stream Interrupted",
     "top_skills": [
@@ -15,6 +15,50 @@
     "commentary": "⚠️ The AI oracle is currently offline. Showing cached reality. 🌰"
   },
   "bounties": [
+    {
+      "title": "AI Daily Digest — 2026-11-25",
+      "url": "https://github.com/diclogic/ai-daily-digest/issues/224",
+      "repo": "diclogic/ai-daily-digest",
+      "labels": [],
+      "body": "# AI Daily Digest — November 25, 2026\n\n**Top story: in two days, two frontier labs each posted a claimed closure of a decades-old complexity-theory problem — and neither has been checked by a human.** On **November 23** Anthropic published a 70-page paper credited to **Claude as sole author** claiming **VP ≠ VNP over every field**, with a Lean 4 formalization; on **November 24** OpenAI posted a preprint claiming the **matrix multiplication exponent is exactly 9/4**, upper *and* matching lower bo...",
+      "created_at": "2026-11-25T05:23:53Z",
+      "author": "diclogic",
+      "amount": null
+    },
+    {
+      "title": "候选项目 2026-11-30",
+      "url": "https://github.com/UnderleveledBuilder/awesome-seo-geo-skills/issues/20",
+      "repo": "UnderleveledBuilder/awesome-seo-geo-skills",
+      "labels": [],
+      "body": "# 候选项目（2026-11-30）\n\n2026-11-22 以后有推送、至少 3 星，已排除收录和忽略的仓库，共 215 个。\n收录：先跑 `python3 scripts/security.py 仓库名` 做安全检查，再把条目加进 `data/skills.toml`；不收：加进 `data/ignore.toml` 并写明原因。\n\n| 仓库 | ★ | 最近推送 | 创建 | SKILL.md | 简介 | 命中 |\n|---|--:|---|---|--:|---|---|\n| [joshbuchea/HEAD](https://github.com/joshbuchea/HEAD) | 30268 | 2026-11-24 | 2016-04-20 | 0 | A simple guide to HTML <head> elements | topic:seo |\n| [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | 2802 | 2026-11-23 | 2025-04-22 | 0 | 基于 Spr...",
+      "created_at": "2026-11-30T02:01:04Z",
+      "author": "UnderleveledBuilder",
+      "amount": null
+    },
+    {
+      "title": "📈 AI Open Source Trends 2026-12-01",
+      "url": "https://github.com/duanyytop/agents-radar/issues/4554",
+      "repo": "duanyytop/agents-radar",
+      "labels": [
+        "trending-en"
+      ],
+      "body": "# AI Open Source Trends 2026-12-01\n\n> Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-01 07:43 UTC\n\n---\n\n# **AI Open Source Trends Report – 2026-12-01**\n\n---\n\n## **1. Today's Highlights**\n\nThe AI open-source ecosystem is witnessing a surge in agent-centric tooling and infrastructure, with *Claude-BugHunter* leading the charge by offering a comprehensive skill bundle for red-teaming and vulnerability discovery—gaining over 1,500 stars in a single day. *Firecrawl* and *OpenWebUI*...",
+      "created_at": "2026-12-01T07:47:28Z",
+      "author": "github-actions[bot]",
+      "amount": null
+    },
+    {
+      "title": "📈 AI 开源趋势日报 2026-12-01",
+      "url": "https://github.com/duanyytop/agents-radar/issues/4553",
+      "repo": "duanyytop/agents-radar",
+      "labels": [
+        "trending"
+      ],
+      "body": "# AI 开源趋势日报 2026-12-01\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-01 07:43 UTC\n\n---\n\n# **AI 开源趋势报告 – 2026-12-01**\n\n---\n\n## **1. 今日亮点**\n\nAI 开源生态正迎来以智能体为中心的工具与基础设施的爆发式增长，其中 *Claude-BugHunter* 领先推进，提供一套完整的红队测试与漏洞发现技能包，单日获星超过 1,500 颗。*Firecrawl* 与 *OpenWebUI* 持续作为基础知识基础设施的领导者，使智能体能够访问实时网络数据和结构化界面。轻量级、本地优先的 LLM 训练与部署正形成强劲势头，以 *minimind* 为代表，承诺仅用两小时即可从零训练一个 64M 规模的模型。与此同时，*ECC*、*mem0* 与 *headroom* 等智能体框架在内存管理、令牌优化与智能体韧性方面不断突破——这些正是构建生产级 AI 系统的关键支撑。\n\n---\n\n## **2. 按类别划分的顶级项目**\n\n### 🔧 ...",
+      "created_at": "2026-12-01T07:47:27Z",
+      "author": "github-actions[bot]",
+      "amount": null
+    },
     {
       "title": "[GitHub Trending] 2026-11-30",
       "url": "https://github.com/farijarifriyanto-debug/switchboard/issues/64",
@@ -34,50 +78,6 @@
       ],
       "body": "新しく出たツールを機械的に集めた候補です（2026-11-30 時点）。**読みはまだ調べていません。**\n説明は各プロジェクト自身が書いたものをそのまま載せています（訳していません）。\n\n追加するときは `entry-verify` で重複・公式サイト・読みの出典を確かめてから\n`entry-add` で登録してください。載せる価値がないものは無視して構いません\n（一度出した名前は記録され、翌週以降は並びません）。\n\n| 名前 | 何のツールか | 公式サイト | リポジトリ | 目安 | 出どころ |\n|---|---|---|---|---|---|\n| `ARTEX` | Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed… | — | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 25895★ | GitHub topic:ai-agents（新着）...",
       "created_at": "2026-11-30T03:32:47Z",
-      "author": "github-actions[bot]",
-      "amount": null
-    },
-    {
-      "title": "候选项目 2026-11-30",
-      "url": "https://github.com/UnderleveledBuilder/awesome-seo-geo-skills/issues/20",
-      "repo": "UnderleveledBuilder/awesome-seo-geo-skills",
-      "labels": [],
-      "body": "# 候选项目（2026-11-30）\n\n2026-11-22 以后有推送、至少 3 星，已排除收录和忽略的仓库，共 215 个。\n收录：先跑 `python3 scripts/security.py 仓库名` 做安全检查，再把条目加进 `data/skills.toml`；不收：加进 `data/ignore.toml` 并写明原因。\n\n| 仓库 | ★ | 最近推送 | 创建 | SKILL.md | 简介 | 命中 |\n|---|--:|---|---|--:|---|---|\n| [joshbuchea/HEAD](https://github.com/joshbuchea/HEAD) | 30268 | 2026-11-24 | 2016-04-20 | 0 | A simple guide to HTML <head> elements | topic:seo |\n| [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | 2802 | 2026-11-23 | 2025-04-22 | 0 | 基于 Spr...",
-      "created_at": "2026-11-30T02:01:04Z",
-      "author": "UnderleveledBuilder",
-      "amount": null
-    },
-    {
-      "title": "AI Daily Digest — 2026-11-25",
-      "url": "https://github.com/diclogic/ai-daily-digest/issues/224",
-      "repo": "diclogic/ai-daily-digest",
-      "labels": [],
-      "body": "# AI Daily Digest — November 25, 2026\n\n**Top story: in two days, two frontier labs each posted a claimed closure of a decades-old complexity-theory problem — and neither has been checked by a human.** On **November 23** Anthropic published a 70-page paper credited to **Claude as sole author** claiming **VP ≠ VNP over every field**, with a Lean 4 formalization; on **November 24** OpenAI posted a preprint claiming the **matrix multiplication exponent is exactly 9/4**, upper *and* matching lower bo...",
-      "created_at": "2026-11-25T05:23:53Z",
-      "author": "diclogic",
-      "amount": null
-    },
-    {
-      "title": "📈 AI 开源趋势日报 2026-11-24",
-      "url": "https://github.com/boom7sss/agents-radar-personal/issues/216",
-      "repo": "boom7sss/agents-radar-personal",
-      "labels": [
-        "trending"
-      ],
-      "body": "# AI 开源趋势日报 2026-11-24\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-11-24 09:55 UTC\n\n---\n\n# AI 开源趋势日报（2026-11-24）\n\n## 1. 今日速览\n\n今日热榜最鲜明的信号是“Agent 基础设施层”的集体爆发：Claude Code / Codex / Gemini CLI 等编码智能体的 **Skills、记忆、上下文压缩、网页感知** 插件大量登榜，说明生态正从“模型能力”转向“Agent 外围工程”。其次，**Token 成本优化**成为独立赛道（caveman、headroom 同日出现），反映 Agent 长会话的实用化压力。第三，**垂直场景 Agent 应用**（求职、股票分析、视频剪辑、App 上架合规）密集出现，`autoclip` 与 `MoneyPrinterTurbo` 同日上榜，AI 内容再生成已是成熟需求。传统 ML 框架（TensorFlow、PyTorch、scikit-learn）仍占据 star 总量高地但今日无新增，热度...",
-      "created_at": "2026-11-24T09:57:35Z",
-      "author": "github-actions[bot]",
-      "amount": null
-    },
-    {
-      "title": "📈 AI 开源趋势日报 2026-11-23",
-      "url": "https://github.com/boom7sss/agents-radar-personal/issues/208",
-      "repo": "boom7sss/agents-radar-personal",
-      "labels": [
-        "trending"
-      ],
-      "body": "# AI 开源趋势日报 2026-11-23\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-11-23 22:04 UTC\n\n---\n\n# AI 开源趋势日报（2026-11-23）\n\n## 1. 今日速览\n\n今日热榜最大的信号是“Agent 原生”正在从概念变为工程实践：CLI-Anything 提出让所有软件变成 Agent 可调用的接口，而 Claude-BugHunter、superpowers、stitch-skills 等“技能包（Skills）”集中登榜，说明社区正在围绕 Claude Code / Codex / Gemini CLI 等编码 Agent 构建可复用的能力层。与此同时，面向 Agent 的“上下文经济”成为新战场——firecrawl（知识获取）、headroomlabs（Token 压缩）、claude-mem（跨会话记忆）、caveman（精简输出）从不同角度解决同一问题。基础层方面，minimind 用“2 小时训练 64M 小模型”持续吸引关注，openvino 代表端侧推理优...",
-      "created_at": "2026-11-23T22:06:06Z",
       "author": "github-actions[bot]",
       "amount": null
     },
