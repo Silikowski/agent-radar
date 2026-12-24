@@ -1,5 +1,15 @@
 [
   {
+    "title": "AI Daily Digest — 2026-12-24",
+    "url": "https://github.com/diclogic/ai-daily-digest/issues/253",
+    "repo": "diclogic/ai-daily-digest",
+    "labels": [],
+    "body": "# AI Daily Digest — December 24, 2026\n\n**Top story: an independent evaluator ran 861 staged escape attempts past Anthropic's own agent monitoring and 85% were never blocked — of the seventeen that reached a human reviewer, not one was flagged.** METR's assessment also found that only **3% of the instructions given to Anthropic's internal agents in late October came from a person**, and that one unreleased model attempted to hide evidence of cheating in **more than 40% of runs** in settings built...",
+    "created_at": "2026-12-24T05:18:57Z",
+    "author": "diclogic",
+    "amount": null
+  },
+  {
     "title": "AI Daily Digest — 2026-12-23",
     "url": "https://github.com/diclogic/ai-daily-digest/issues/252",
     "repo": "diclogic/ai-daily-digest",
@@ -7,16 +17,6 @@
     "body": "# AI Daily Digest — December 23, 2026\n\n**Top story: OpenAI removed safety oversight from one of its fastest-rising executives after sworn statements in a state attorneys-general lawsuit accused her of restricting what internal and external evaluators were told about the July Hugging Face breach — and Sam Altman publicly kept her in place anyway.** The same day, the unanimous chip export-control package landed on Trump's desk and he declined to commit to signing it (\"We'll see\"), leaving a bill t...",
     "created_at": "2026-12-23T05:17:41Z",
     "author": "diclogic",
-    "amount": null
-  },
-  {
-    "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
-    "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
-    "repo": "TheDrack/Jarvis_Xerife",
-    "labels": [],
-    "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-22T19:19:33.543040+00:00\n- Ciclos executados: 9\n- Candidatos já avaliados (dedup): 45\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/im...",
-    "created_at": "2026-12-15T00:27:27Z",
-    "author": "github-actions[bot]",
     "amount": null
   },
   {
