@@ -1,5 +1,15 @@
 [
   {
+    "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
+    "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
+    "repo": "TheDrack/Jarvis_Xerife",
+    "labels": [],
+    "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-25T18:43:10.281785+00:00\n- Ciclos executados: 12\n- Candidatos já avaliados (dedup): 60\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/i...",
+    "created_at": "2026-12-15T00:27:27Z",
+    "author": "github-actions[bot]",
+    "amount": null
+  },
+  {
     "title": "AI Daily Digest — 2026-12-24",
     "url": "https://github.com/diclogic/ai-daily-digest/issues/253",
     "repo": "diclogic/ai-daily-digest",
@@ -559,18 +569,6 @@
     ],
     "body": "# AI 开源趋势日报 2026-06-12\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-06-12 03:37 UTC\n\n---\n\n# 📰 AI 开源趋势日报 (2026-06-12)\n\n## 1. 今日速览\n- **“智能体技能”爆发达成社区共识**：今日 GitHub Trending 榜单被 AI Agent 的技能包、提示词框架和工作流彻底霸占，以 `agent-skills`、`pm-skills` 为代表的项目单日斩获数千 Star，标志着 AI 应用正从“通用对话”向“专业化、模块化技能执行”迈进。\n- **英伟达入局 Agent 安全审查**：NVIDIA 开源了针对 AI 智能体技能的安全扫描工具 `SkillSpector`，意味着随着 Agent 自动化执行权限的扩大，AI 供应链安全与行为合规已成为大厂关注的重点基础设施。\n- **端侧与本地-first 智能体分析工具兴起**：随着各类 Coding Agent（如 Claude Code, Codex）的普及，用于监控、分析本地 AI...",
     "created_at": "2026-06-12T03:47:37Z",
-    "author": "github-actions[bot]",
-    "amount": null
-  },
-  {
-    "title": "📈 AI Open Source Trends 2026-06-01",
-    "url": "https://github.com/AlexdanerZe/agents-radar/issues/69",
-    "repo": "AlexdanerZe/agents-radar",
-    "labels": [
-      "trending-en"
-    ],
-    "body": "# AI Open Source Trends 2026-06-01\n\n> Sources: GitHub Trending + GitHub Search API | Generated: 2026-06-01 03:42 UTC\n\n---\n\n# AI Open Source Trends Report: June 1, 2026\n\n---\n\n## 1. Today's Highlights\n\nToday's open-source AI landscape is dominated by the explosive convergence of **persistent memory layers** and **commoditized agent harnesses**. The launch of `anthropics/claude-code` has catalyzed a rich plugin ecosystem (`EveryInc/compound-engineering-plugin`, `revfactory/harness`), while `superme...",
-    "created_at": "2026-06-01T03:53:37Z",
     "author": "github-actions[bot]",
     "amount": null
   }
