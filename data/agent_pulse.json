@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:31:05.456Z",
+  "generated_at": "2026-12-26T14:44:33.253Z",
   "analysis": {
     "market_sentiment": "Data Stream Interrupted",
     "top_skills": [
@@ -15,6 +15,16 @@
     "commentary": "⚠️ The AI oracle is currently offline. Showing cached reality. 🌰"
   },
   "bounties": [
+    {
+      "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
+      "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
+      "repo": "TheDrack/Jarvis_Xerife",
+      "labels": [],
+      "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-25T18:43:10.281785+00:00\n- Ciclos executados: 12\n- Candidatos já avaliados (dedup): 60\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/i...",
+      "created_at": "2026-12-15T00:27:27Z",
+      "author": "github-actions[bot]",
+      "amount": null
+    },
     {
       "title": "AI Daily Digest — 2026-12-24",
       "url": "https://github.com/diclogic/ai-daily-digest/issues/253",
@@ -109,16 +119,6 @@
       "body": "# AI Daily Digest — December 9, 2026\n\n**Top story: Anthropic has banned cryptanalysis on Claude — and the ban arrived on the same day its own in-house mathematician claimed a cascade of new number-theory results produced with Claude.** Effective **December 8**, Anthropic's Usage Policy bars using Claude to develop novel or improved methods for breaking widely used cryptography, or to solve the mathematical problems that cryptography's security rests on. Live classifiers enforce it on **Opus 5.5,...",
       "created_at": "2026-12-09T05:16:24Z",
       "author": "diclogic",
-      "amount": null
-    },
-    {
-      "title": "[GitHub Trending] 2026-12-07",
-      "url": "https://github.com/farijarifriyanto-debug/switchboard/issues/65",
-      "repo": "farijarifriyanto-debug/switchboard",
-      "labels": [],
-      "body": "# GitHub repository watch — week of 2026-12-07\n\n**Source:** GitHub Search API. **Stars = total stars; change = difference from the prior weekly snapshot, not the official GitHub Trending ranking.**\n**Comparison:** versus last available report snapshot. Negative differences are clamped to zero.\n**Scope:** source repositories only; no dependency installation, code execution, or cloning. Public metadata is untrusted.\n\n| # | Repository | Total stars | Change | Search categories |\n| ---: | --- | ---:...",
-      "created_at": "2026-12-07T09:16:08Z",
-      "author": "github-actions[bot]",
       "amount": null
     }
   ]
