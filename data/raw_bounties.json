@@ -1,11 +1,13 @@
 [
   {
-    "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
-    "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
-    "repo": "TheDrack/Jarvis_Xerife",
-    "labels": [],
-    "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-25T18:43:10.281785+00:00\n- Ciclos executados: 12\n- Candidatos já avaliados (dedup): 60\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/i...",
-    "created_at": "2026-12-15T00:27:27Z",
+    "title": "GitHub trending report (weekly)",
+    "url": "https://github.com/qte77/ai-agents-research/issues/1293",
+    "repo": "qte77/ai-agents-research",
+    "labels": [
+      "gh-trending"
+    ],
+    "body": "Weekly scan of GitHub repository search, run 2026-12-21. Sources: `topic:ai-agents`, `topic:agentic-ai`, `topic:llm`, `topic:mcp-server`, `topic:claude-code`, `agent in:name,description`, `llm in:name,description`, `mcp in:name,description`, `claude in:name,description`. Forks and archived repos are left out. These are leads to triage, not findings.\n\n## New this week (created in the last 7 days, most stars first)\n\n| Repo | Stars | Language | Description |\n|---|---|---|---|\n| [walidboulanouar/fre...",
+    "created_at": "2026-12-07T00:11:09Z",
     "author": "github-actions[bot]",
     "amount": null
   },
@@ -50,18 +52,6 @@
     ],
     "body": "# AI 开源趋势日报 2026-12-21\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-21 19:50 UTC\n\n---\n\n# AI 开源趋势日报 · 2026-12-21\n\n> 数据说明：Trending 榜单仅提供“今日新增 stars”（这些仓库总量均显示为 ⭐0，仅代表榜单未给出总量）；主题搜索结果为 7 天内活跃项目的累计 stars。下文两个数据源在指标含义与数量级上不可直接横向比较。原始 Trending 的 15 个仓库**全部**与 AI/ML 相关（含 AI 直接使用、AI 硬件语音或 AI 训练基础设施），因此无项目被剔除。\n\n---\n\n## 1. 今日速览\n\n今天 AI 开源热度最集中的关键词是 **“Agent Harness（智能体运行外壳/脚手架）与 Skills（技能包）”**：从 `affaan-m/ECC`、`1jehuang/jcode`、`MengTo/Skills` 到 `scenario-labs/skills`、`Graphify-Labs/graphify`...",
     "created_at": "2026-12-21T19:52:45Z",
-    "author": "github-actions[bot]",
-    "amount": null
-  },
-  {
-    "title": "GitHub trending report (weekly)",
-    "url": "https://github.com/qte77/ai-agents-research/issues/1293",
-    "repo": "qte77/ai-agents-research",
-    "labels": [
-      "gh-trending"
-    ],
-    "body": "Weekly scan of GitHub repository search, run 2026-12-21. Sources: `topic:ai-agents`, `topic:agentic-ai`, `topic:llm`, `topic:mcp-server`, `topic:claude-code`, `agent in:name,description`, `llm in:name,description`, `mcp in:name,description`, `claude in:name,description`. Forks and archived repos are left out. These are leads to triage, not findings.\n\n## New this week (created in the last 7 days, most stars first)\n\n| Repo | Stars | Language | Description |\n|---|---|---|---|\n| [walidboulanouar/fre...",
-    "created_at": "2026-12-07T00:11:09Z",
     "author": "github-actions[bot]",
     "amount": null
   },
@@ -569,6 +559,18 @@
     ],
     "body": "# AI 开源趋势日报 2026-06-12\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-06-12 03:37 UTC\n\n---\n\n# 📰 AI 开源趋势日报 (2026-06-12)\n\n## 1. 今日速览\n- **“智能体技能”爆发达成社区共识**：今日 GitHub Trending 榜单被 AI Agent 的技能包、提示词框架和工作流彻底霸占，以 `agent-skills`、`pm-skills` 为代表的项目单日斩获数千 Star，标志着 AI 应用正从“通用对话”向“专业化、模块化技能执行”迈进。\n- **英伟达入局 Agent 安全审查**：NVIDIA 开源了针对 AI 智能体技能的安全扫描工具 `SkillSpector`，意味着随着 Agent 自动化执行权限的扩大，AI 供应链安全与行为合规已成为大厂关注的重点基础设施。\n- **端侧与本地-first 智能体分析工具兴起**：随着各类 Coding Agent（如 Claude Code, Codex）的普及，用于监控、分析本地 AI...",
     "created_at": "2026-06-12T03:47:37Z",
+    "author": "github-actions[bot]",
+    "amount": null
+  },
+  {
+    "title": "📈 AI Open Source Trends 2026-06-01",
+    "url": "https://github.com/AlexdanerZe/agents-radar/issues/69",
+    "repo": "AlexdanerZe/agents-radar",
+    "labels": [
+      "trending-en"
+    ],
+    "body": "# AI Open Source Trends 2026-06-01\n\n> Sources: GitHub Trending + GitHub Search API | Generated: 2026-06-01 03:42 UTC\n\n---\n\n# AI Open Source Trends Report: June 1, 2026\n\n---\n\n## 1. Today's Highlights\n\nToday's open-source AI landscape is dominated by the explosive convergence of **persistent memory layers** and **commoditized agent harnesses**. The launch of `anthropics/claude-code` has catalyzed a rich plugin ecosystem (`EveryInc/compound-engineering-plugin`, `revfactory/harness`), while `superme...",
+    "created_at": "2026-06-01T03:53:37Z",
     "author": "github-actions[bot]",
     "amount": null
   }
