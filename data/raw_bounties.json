@@ -1,5 +1,37 @@
 [
   {
+    "title": "Add github_search, persist source failures, and harden parsers",
+    "url": "https://github.com/JNZader/repo-radar/pull/8",
+    "repo": "JNZader/repo-radar",
+    "labels": [],
+    "body": "## Summary\n\nFive source and scan-history improvements. Existing TOML files keep parsing unchanged (`since` still works on `github_trending`; `[[feeds]]` and current `[[sources]]` entries are unaffected).\n\n### 1. GitHub Trending parser\n\nLive trending articles can put `href=\"/sponsors/USER\"` before the repository link. The parser treated that two-segment path as a repo candidate. It now skips sponsors and other non-repo routes (`orgs`, `users`, `topics`, `collections`, `marketplace`, `apps`, and s...",
+    "created_at": "2026-12-30T12:10:46Z",
+    "author": "JNZader",
+    "amount": null
+  },
+  {
+    "title": "📈 AI Open Source Trends 2026-12-30",
+    "url": "https://github.com/datnguyenquy94/news-radar/issues/1536",
+    "repo": "datnguyenquy94/news-radar",
+    "labels": [
+      "trending-en"
+    ],
+    "body": "# AI Open Source Trends 2026-12-30\n\n> Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-30 05:53 UTC\n\n---\n\n# AI Open Source Trends Report – 2026-12-30\n\n### Step 1 (Filter)\nSelected AI/ML-relevant projects from the trending and topic data, excluding general tools, frontend frameworks, and games. Projects flagged with `[topic:llm]`, `[topic:ai-agent]`, `[topic:ml]`, `[topic:rag]`, or `[topic:vector-db]` were kept. Non-AI trending repos (e.g., general utility repos without AI tags) ...",
+    "created_at": "2026-12-30T05:59:12Z",
+    "author": "datnguyenquy94",
+    "amount": null
+  },
+  {
+    "title": "AI Daily Digest — 2026-12-30",
+    "url": "https://github.com/diclogic/ai-daily-digest/issues/259",
+    "repo": "diclogic/ai-daily-digest",
+    "labels": [],
+    "body": "# AI Daily Digest — December 30, 2026\n\n**Top story: Alphabet told the SEC that an attacker used an employee credential to copy code from two Gemini models out of a cloud testing environment on December 24–25 — the first publicly known code theft from a frontier AI lab.** Google says no customer, user or training data was touched and no unreleased model was reached, but its filing never says whether the stolen \"model code\" included weights, and security researchers say that distinction is the who...",
+    "created_at": "2026-12-30T05:17:45Z",
+    "author": "diclogic",
+    "amount": null
+  },
+  {
     "title": "AI Daily Digest — 2026-12-29",
     "url": "https://github.com/diclogic/ai-daily-digest/issues/258",
     "repo": "diclogic/ai-daily-digest",
@@ -7,30 +39,6 @@
     "body": "# AI Daily Digest — December 29, 2026\n\n**Top story: Anthropic shipped a hidden device-inspection module in Claude Desktop, an Anthropic engineer confirmed it on X, and the company removed it a day later — without publishing a word about it.** The component, internally named **Umber Finch**, was found by reverse-engineers at the third-party **LiteLoaderCC** project and could make **153 system queries** producing a report with **136 fields**. It is now the largest Hacker News AI thread of the mont...",
     "created_at": "2026-12-29T05:19:54Z",
     "author": "diclogic",
-    "amount": null
-  },
-  {
-    "title": "📈 AI Open Source Trends 2026-12-29",
-    "url": "https://github.com/duanyytop/agents-radar/issues/4937",
-    "repo": "duanyytop/agents-radar",
-    "labels": [
-      "trending-en"
-    ],
-    "body": "# AI Open Source Trends 2026-12-29\n\n> Sources: GitHub Trending + GitHub Search API | Generated: 2026-12-29 04:23 UTC\n\n---\n\n# **AI Open Source Trends Report**  \n*Date: 2026-12-29 | Data Sources: GitHub Trending + AI Topic Search (last 7 days)*\n\n---\n\n## **1. Today's Highlights**\n\nThe AI open-source ecosystem is witnessing a surge in agent-centric innovation, with projects enabling autonomous internet access, real-time decision-making, and cross-platform execution. Notably, **Agent-Reach** and **Ag...",
-    "created_at": "2026-12-29T04:28:14Z",
-    "author": "github-actions[bot]",
-    "amount": null
-  },
-  {
-    "title": "📈 AI 开源趋势日报 2026-12-29",
-    "url": "https://github.com/duanyytop/agents-radar/issues/4936",
-    "repo": "duanyytop/agents-radar",
-    "labels": [
-      "trending"
-    ],
-    "body": "# AI 开源趋势日报 2026-12-29\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-29 04:23 UTC\n\n---\n\n# **AI 开源趋势报告**  \n*日期：2026-12-29 | 数据来源：GitHub Trending + AI 主题搜索（最近7天）*\n\n---\n\n## **1. 今日亮点**\n\nAI 开源生态正迎来以智能体为中心的创新热潮，各类项目正推动人工智能实现自主联网、实时决策与跨平台执行。尤为突出的是 **Agent-Reach** 与 **Agent-Sprite-Forge**，它们正在拓展 AI 智能体的感知与创造能力——将文本转化为可玩游戏，并实现无需 API 费用的完整网页浏览。轻量级、本地优先的智能体框架如 **CowAgent**、**NanoBot** 与 **Freefall** 的兴起，反映出对隐私保护、自托管 AI 工作流日益增长的需求。与此同时，向量数据库与 RAG 基础设施持续快速成熟，**OpenViking**、**PageIndex** 与 **C...",
-    "created_at": "2026-12-29T04:28:13Z",
-    "author": "github-actions[bot]",
     "amount": null
   },
   {
@@ -551,18 +559,6 @@
     "body": "# AI 开源趋势日报 2026-06-21\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-06-21 04:53 UTC\n\n---\n\n<think>Let me analyze the data carefully and produce a comprehensive AI open-source trends report.\n\n**Step 1: Filtering AI-related projects from Trending**\n\nLet me go through the Trending list and identify AI-related ones:\n\n1. **palmier-io/palmier-pro** (+902) - \"macOS video editor built for AI\" - AI应用 ✅\n2. **penpot/penpot** (+420) - Open-source design tool - NOT AI related, generic design tool...",
     "created_at": "2026-06-21T04:59:27Z",
     "author": "github-actions[bot]",
-    "amount": null
-  },
-  {
-    "title": "KL3: Cross-episode Topic dedup — the follow-up #653 flagged but never filed",
-    "url": "https://github.com/chipi/podcast_scraper/issues/1240",
-    "repo": "chipi/podcast_scraper",
-    "labels": [
-      "semantic search"
-    ],
-    "body": "Follow-up on RFC-072 §Known Limitations §3 (\\\"Topic deduplication\\\"). Search v3 (#1229) inherits this on Consensus / Timeline / topic-scoped rail launchers.\n\n## The problem\n\nThe same concept is extracted under different labels across episodes → different \\`topic:{slug}\\`:\n\n- \\`topic:ai-regulation\\` vs \\`topic:ai-policy\\` vs \\`topic:artificial-intelligence-governance\\`\n- \\`topic:federal-reserve\\` vs \\`topic:fed\\` vs \\`topic:the-fed\\`\n\nCross-episode queries anchored on \\`topic:{slug}\\` miss data. ...",
-    "created_at": "2026-07-20T10:50:49Z",
-    "author": "chipi",
     "amount": null
   }
 ]
