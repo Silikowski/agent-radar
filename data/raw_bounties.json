@@ -1,12 +1,12 @@
 [
   {
-    "title": "Add github_search, persist source failures, and harden parsers",
-    "url": "https://github.com/JNZader/repo-radar/pull/8",
-    "repo": "JNZader/repo-radar",
+    "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
+    "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
+    "repo": "TheDrack/Jarvis_Xerife",
     "labels": [],
-    "body": "## Summary\n\nFive source and scan-history improvements. Existing TOML files keep parsing unchanged (`since` still works on `github_trending`; `[[feeds]]` and current `[[sources]]` entries are unaffected).\n\n### 1. GitHub Trending parser\n\nLive trending articles can put `href=\"/sponsors/USER\"` before the repository link. The parser treated that two-segment path as a repo candidate. It now skips sponsors and other non-repo routes (`orgs`, `users`, `topics`, `collections`, `marketplace`, `apps`, and s...",
-    "created_at": "2026-12-30T12:10:46Z",
-    "author": "JNZader",
+    "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-30T19:30:31.236278+00:00\n- Ciclos executados: 17\n- Candidatos já avaliados (dedup): 85\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/i...",
+    "created_at": "2026-12-15T00:27:27Z",
+    "author": "github-actions[bot]",
     "amount": null
   },
   {
