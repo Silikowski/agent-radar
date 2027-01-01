@@ -1,15 +1,5 @@
 [
   {
-    "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
-    "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
-    "repo": "TheDrack/Jarvis_Xerife",
-    "labels": [],
-    "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-30T19:30:31.236278+00:00\n- Ciclos executados: 17\n- Candidatos já avaliados (dedup): 85\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/i...",
-    "created_at": "2026-12-15T00:27:27Z",
-    "author": "github-actions[bot]",
-    "amount": null
-  },
-  {
     "title": "📈 AI Open Source Trends 2026-12-30",
     "url": "https://github.com/datnguyenquy94/news-radar/issues/1536",
     "repo": "datnguyenquy94/news-radar",
@@ -559,6 +549,18 @@
     "body": "# AI 开源趋势日报 2026-06-21\n\n> 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-06-21 04:53 UTC\n\n---\n\n<think>Let me analyze the data carefully and produce a comprehensive AI open-source trends report.\n\n**Step 1: Filtering AI-related projects from Trending**\n\nLet me go through the Trending list and identify AI-related ones:\n\n1. **palmier-io/palmier-pro** (+902) - \"macOS video editor built for AI\" - AI应用 ✅\n2. **penpot/penpot** (+420) - Open-source design tool - NOT AI related, generic design tool...",
     "created_at": "2026-06-21T04:59:27Z",
     "author": "github-actions[bot]",
+    "amount": null
+  },
+  {
+    "title": "KL3: Cross-episode Topic dedup — the follow-up #653 flagged but never filed",
+    "url": "https://github.com/chipi/podcast_scraper/issues/1240",
+    "repo": "chipi/podcast_scraper",
+    "labels": [
+      "semantic search"
+    ],
+    "body": "Follow-up on RFC-072 §Known Limitations §3 (\\\"Topic deduplication\\\"). Search v3 (#1229) inherits this on Consensus / Timeline / topic-scoped rail launchers.\n\n## The problem\n\nThe same concept is extracted under different labels across episodes → different \\`topic:{slug}\\`:\n\n- \\`topic:ai-regulation\\` vs \\`topic:ai-policy\\` vs \\`topic:artificial-intelligence-governance\\`\n- \\`topic:federal-reserve\\` vs \\`topic:fed\\` vs \\`topic:the-fed\\`\n\nCross-episode queries anchored on \\`topic:{slug}\\` miss data. ...",
+    "created_at": "2026-07-20T10:50:49Z",
+    "author": "chipi",
     "amount": null
   }
 ]

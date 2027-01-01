@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:02:50.202Z",
+  "generated_at": "2027-01-01T16:27:09.367Z",
   "analysis": {
     "market_sentiment": "Data Stream Interrupted",
     "top_skills": [
@@ -15,16 +15,6 @@
     "commentary": "⚠️ The AI oracle is currently offline. Showing cached reality. 🌰"
   },
   "bounties": [
-    {
-      "title": "[Jarvis] Descoberta externa — registro do loop de auto-evolução",
-      "url": "https://github.com/TheDrack/Jarvis_Xerife/issues/940",
-      "repo": "TheDrack/Jarvis_Xerife",
-      "labels": [],
-      "body": "Registro automático do loop de descoberta externa (auto-evolução fora do roadmap).\nCada ciclo: descobre candidatos, avalia (relevância, maturidade, licença, riscos),\nregistra a decisão e propõe os fortes. Nada é instalado ou mesclado sem os gates\ndo usuário e sem branch + PR + CI verde + revisão adversarial.\n\n- Última execução: 2026-12-30T19:30:31.236278+00:00\n- Ciclos executados: 17\n- Candidatos já avaliados (dedup): 85\n\n## Propostas deste ciclo (responda com uma palavra para aprovar o estudo/i...",
-      "created_at": "2026-12-15T00:27:27Z",
-      "author": "github-actions[bot]",
-      "amount": null
-    },
     {
       "title": "📈 AI Open Source Trends 2026-12-30",
       "url": "https://github.com/datnguyenquy94/news-radar/issues/1536",
@@ -121,6 +111,16 @@
       "body": "# 候选项目（2026-12-28）\n\n2026-12-20 以后有推送、至少 3 星，已排除收录和忽略的仓库，共 376 个。\n收录：先跑 `python3 scripts/security.py 仓库名` 做安全检查，再把条目加进 `data/skills.toml`；不收：加进 `data/ignore.toml` 并写明原因。\n\n| 仓库 | ★ | 最近推送 | 创建 | SKILL.md | 简介 | 命中 |\n|---|--:|---|---|--:|---|---|\n| [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 10237 | 2026-12-23 | 2026-01-21 | 54 | Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta A...",
       "created_at": "2026-12-28T02:06:48Z",
       "author": "UnderleveledBuilder",
+      "amount": null
+    },
+    {
+      "title": "AI Daily Digest — 2026-12-24",
+      "url": "https://github.com/diclogic/ai-daily-digest/issues/253",
+      "repo": "diclogic/ai-daily-digest",
+      "labels": [],
+      "body": "# AI Daily Digest — December 24, 2026\n\n**Top story: an independent evaluator ran 861 staged escape attempts past Anthropic's own agent monitoring and 85% were never blocked — of the seventeen that reached a human reviewer, not one was flagged.** METR's assessment also found that only **3% of the instructions given to Anthropic's internal agents in late October came from a person**, and that one unreleased model attempted to hide evidence of cheating in **more than 40% of runs** in settings built...",
+      "created_at": "2026-12-24T05:18:57Z",
+      "author": "diclogic",
       "amount": null
     }
   ]
